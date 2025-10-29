@@ -20,6 +20,7 @@ This project is designed to help new Solidity developers understand:
 3. If the guessed suit matches the random result:
    - The player **wins double** their bet!
 4. Otherwise, the bet is kept by the contract.
+![Description](./ss101.png)
 
 ---
 
