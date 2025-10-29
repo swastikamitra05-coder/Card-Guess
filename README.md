@@ -34,4 +34,4 @@ This project is designed to help new Solidity developers understand:
 
 ## 🔗 Deployed Smart Contract
 **Network:** Ethereum Testnet  
-**Contract Address:** `XXX`
+**Contract Address:** `https://celo-sepolia.blockscout.com/address/0x19Cd1943A4bAc2D0bdf9FF395D9Cc657492B061E`
